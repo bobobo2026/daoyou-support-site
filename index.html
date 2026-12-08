@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>道友录 · 农历生日与干支历 — 官方网站 / Official Site</title>
+  <style>
+    :root {
+      --paper: #F7F7F3;
+      --card: #FFFFFF;
+      --ink: #171B19;
+      --muted: #5A625E;
+      --border: #E5E4DE;
+      --crimson: #A92925;
+      --jade: #536F62;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Helvetica Neue", sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.72;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 20px 72px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      color: var(--crimson);
+      border: 1px solid rgba(169, 41, 37, 0.28);
+      background: #FAF2F1;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; font-weight: 600; letter-spacing: 0.02em; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 15px; }
+    nav { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px; }
+    nav a {
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    nav a.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0 32px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 16px; color: var(--ink); }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .en { margin-top: 32px; padding-top: 24px; border-top: 1px dashed var(--border); color: var(--muted); font-size: 14px; }
+    footer { margin-top: 40px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 20px; }
+    footer a { color: var(--jade); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">道友录 · LOCAL-FIRST CALENDAR &amp; ALMANAC</div>
+      <h1>道友录 - 农历生日与干支历</h1>
+      <p class="subtitle">纯本地离线的传统干支历法、农历公历生日提醒、亲友档案与日课修行手账。</p>
+      <nav>
+        <a class="primary" href="./support/">技术支持 / Support</a>
+        <a href="./privacy-policy/">隐私政策 / Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>亲友名册与干支参考</h2>
+        <p>本地整理亲友生辰与出生地，离线推演四柱干支、十神藏干、真太阳时与紫微十二宫盘面，方便随时翻阅与记录笔记。</p>
+      </div>
+      <div class="card">
+        <h2>农历 &amp; 公历双历提醒</h2>
+        <p>内置闰月与大小月智能处理，自动计算亲友农历、公历生日倒计时，并通过 iOS 本地通知提前准时提醒。</p>
+      </div>
+      <div class="card">
+        <h2>修行功课与桌面小组件</h2>
+        <p>记录每日静坐、读书、作息等习惯打卡与连续里程碑；支持 iOS 桌面小组件实时呈现今日干支与近期提醒。</p>
+      </div>
+      <div class="card">
+        <h2>100% 本地优先，零云端采集</h2>
+        <p>无需注册登录、无广告、无第三方追踪 SDK。所有数据仅存于您的设备本地，支持随时一键导出 JSON 备份。</p>
+      </div>
+    </section>
+
+    <section class="en">
+      <strong>About Daoyou (道友录)</strong><br />
+      Daoyou is an offline-first Chinese lunar birthday reminder, traditional Sexagenary (Ganzhi) almanac, cultural calendar reference (BaZi &amp; Ziwei charts), and personal habit-observance journal for iPhone and iPad. No account is required, and all personal data stays exclusively on your device.
+    </section>
+
+    <footer>
+      Bundle ID: <code>com.xuanqing.daoyou</code> ·
+      <a href="./privacy-policy/">隐私政策 (Privacy Policy)</a> ·
+      <a href="./support/">技术支持 (Support)</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+# 道友錄（道友录 / Daoyou）
+
+> 一款 100% 純本機離線、零廣告、不收集任何資料（Data Not Collected）的宣紙水墨風 iOS / iPadOS 應用，集農曆公曆雙曆生日提醒、四柱干支真太陽時排盤、紫微斗數十二宮與東方節律持守手帳於一體。
+>
+> An offline-first, ad-free, zero-tracking ("Data Not Collected") iOS & iPadOS app with Xuanzhi ink-paper aesthetics for Chinese lunar/solar birthday reminders, offline BaZi (Four Pillars with True Solar Time), Ziwei Doushu (12 Palaces), and personal daily observance journaling.
+
+## Official Links
+
+- Official Website: https://bobobo2026.github.io/daoyou-support-site/
+- App Store (iPhone & iPad): https://apps.apple.com/app/id6844408932
+- Privacy Policy: https://bobobo2026.github.io/daoyou-support-site/privacy-policy/
+- Support & FAQ: https://bobobo2026.github.io/daoyou-support-site/support/
+- Bundle ID: `com.xuanqing.daoyou`
+- Current Overseas Version: `1.0.1` (Traditional Chinese & Simplified Chinese real-time toggle)
+- Price: Free download on App Store
+- Contact: zhangze1029@gmail.com
+
+## Core Features (5 Modules)
+
+1. **宣紙名冊 · 親友檔案 (Xuanzhi Friend & Family Roster)**
+   - Organize family and friend birth dates, birthplaces, personal notes, and Day-Master / Month-Branch seal badges locally on-device.
+   - Instant search by name, Day Master, Month Branch, or birthplace; overview of Five Elements distribution across your circle.
+
+2. **四柱干支 · 百城離線真太陽時 (Four Pillars BaZi & Offline True Solar Time)**
+   - Built-in offline latitude/longitude database for 130+ cities plus manual coordinate input for accurate Equation-of-Time / True Solar Time correction without internet access.
+   - Displays Four Pillars, Ten Gods (十神), Hidden Stems (藏干), Nayin (納音), Twelve Stages (十二長生), Void Branches (空亡), Earthly Branch interactions, and Luck Pillars / Annual cycles.
+
+3. **紫微十二宮 · 星曜盤面 (Ziwei Doushu 12 Palaces)**
+   - One-tap switch from BaZi to a classic 12-palace Ziwei square chart calculated 100% locally.
+   - Shows Five-Element Bureau, 14 Major Stars with brightness tiers, Four Transformations (生年四化), auxiliary stars, and tap-to-inspect palace details with Decade/Annual overlays.
+
+4. **陰陽雙曆 · 生日提醒 (Lunar & Solar Dual-Calendar Birthday Reminders)**
+   - Accurate leap-month (閏月) and 29/30-day lunar month handling.
+   - Calculates upcoming solar dates and countdowns for lunar birthdays and schedules multi-year local iOS notifications (`UNUserNotificationCenter`) without any push server.
+   - Includes iOS Home Screen Widgets (WidgetKit) synced locally via on-device App Group (`group.com.xuanqing.daoyou`).
+
+5. **積日成章 · 持守手帳 (Eastern-Rhythm Habit & Observance Journal)**
+   - Calm habit and self-cultivation tracker (e.g., morning meditation, reading classics, early sleep) anchored by 3 / 9 / 21 / 49 / 81 / 108-day milestones.
+   - Tracks current streak, total journey, best streak, and gentle pause/reset history privately on device.
+
+## Privacy & Architecture Guarantee
+
+- **Data Not Collected**: App Store privacy nutrition label declares zero data collected, zero third-party analytics, zero ads, and zero account requirement.
+- **100% Offline**: Works completely in Airplane Mode; no user profile or note ever leaves the device.
+- **User-Owned Backup**: Built-in local JSON export and import for lossless device migration.
+- **Cultural Reference Notice**: All Ganzhi, BaZi, and Ziwei calculations are intended for traditional calendar study, cultural appreciation, and personal note-taking—not medical, legal, financial, or fortune-telling advice.

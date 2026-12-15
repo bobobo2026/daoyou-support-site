@@ -7,7 +7,7 @@
 ## Official Links
 
 - Official Website: https://bobobo2026.github.io/daoyou-support-site/
-- App Store (iPhone & iPad): https://apps.apple.com/app/id6844408932
+- App Store (iPhone & iPad): https://apps.apple.com/app/id6844408932?ct=daoyou_landing&mt=8
 - Privacy Policy: https://bobobo2026.github.io/daoyou-support-site/privacy-policy/
 - Support & FAQ: https://bobobo2026.github.io/daoyou-support-site/support/
 - Bundle ID: `com.xuanqing.daoyou`

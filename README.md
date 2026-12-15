@@ -4,13 +4,13 @@
 
 ### 宣紙裡的農曆生辰與干支曆 · 100% Offline Lunar Birthday, BaZi & Ziwei Dou Shu App for iPhone & iPad
 
-[![Download on the App Store](https://img.shields.io/badge/App%20Store-Free%20Download-000000?logo=apple&logoColor=white)](https://apps.apple.com/app/id6844408932)
+[![Download on the App Store](https://img.shields.io/badge/App%20Store-Free%20Download-000000?logo=apple&logoColor=white)](https://apps.apple.com/app/id6844408932?ct=daoyou_landing&mt=8)
 [![Live Landing Page](https://img.shields.io/badge/Official%20Site-Live-9E2F26)](https://bobobo2026.github.io/daoyou-support-site/)
 [![Privacy](https://img.shields.io/badge/Privacy-Data%20Not%20Collected-2D6A4F)](https://bobobo2026.github.io/daoyou-support-site/privacy-policy/)
 [![Languages](https://img.shields.io/badge/Languages-%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87%20%7C%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-B08946)](https://bobobo2026.github.io/daoyou-support-site/)
 
 <p>
-  <a href="https://apps.apple.com/app/id6844408932">
+  <a href="https://apps.apple.com/app/id6844408932?ct=daoyou_landing&mt=8">
     <img src="assets/og-card.png" alt="Daoyou (道友錄) — Xuanzhi Offline Lunar Birthday, BaZi & Ziwei Dou Shu iOS App" width="90%" />
   </a>
 </p>
@@ -29,7 +29,7 @@
 
 ## Links
 
-- **App Store (iPhone & iPad)**: https://apps.apple.com/app/id6844408932
+- **App Store (iPhone & iPad)**: https://apps.apple.com/app/id6844408932?ct=daoyou_landing&mt=8
 - **Official Website**: https://bobobo2026.github.io/daoyou-support-site/
 - **Privacy Policy**: https://bobobo2026.github.io/daoyou-support-site/privacy-policy/
 - **Support**: https://bobobo2026.github.io/daoyou-support-site/support/
